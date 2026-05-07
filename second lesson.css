@@ -1,0 +1,87 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(171, 56%, 91%);
+}
+
+.container {
+    background-color: hsl(0, 0%, 100%);
+    width: 380px;
+    margin: 80px auto;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: zoom-in;
+}
+
+.container h1 {
+    margin-bottom: 20px;
+}
+
+.container .name {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.container .mail input,
+.container .name input {
+    width: 100%;
+    margin: 5px auto 10px;
+    padding: 5px 3px;
+    border: 1px solid hsl(186, 15%, 59%);
+    border-radius: 5px;
+}
+
+.container .mail,
+.container label {
+    font-size: 13px;
+}
+
+.container .query {
+    display: flex;
+    gap: 10px;
+
+}
+
+.container .query .enquiry,
+.container .query .request {
+    width: 100%;
+    margin: 5px auto 10px;
+    padding: 5px 3px;
+    border: 1px solid hsl(186, 15%, 59%);
+    border-radius: 5px;
+}
+
+.container .message {
+    font-size: 13px;
+    border-radius: 5px;
+}
+
+.container .message textarea {
+    width: 100%;
+    height: 70px;
+    margin: 10px auto 20px;
+    border: 1px solid hsl(170, 74%, 33%);
+    border-radius: 5px;
+}
+
+.container .btn {
+    width: 100%;
+    background-color: hsl(170, 74%, 33%);
+    border: none;
+    padding: 5px 3px;
+    border-radius: 5px;
+}
+
+.container .box {
+    margin-bottom: 20px;
+    display: flex;
+
+}
